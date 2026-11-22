@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">dsh-sidebar-compact</title>
+  <desc id="desc">A blue rounded tile with three white slider rails and knobs.</desc>
+  <defs>
+    <linearGradient id="blue" x1="4" y1="4" x2="60" y2="64" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#477cf1"/>
+      <stop offset="1" stop-color="#2b55cb"/>
+    </linearGradient>
+  </defs>
+  <rect x=".5" y=".5" width="63" height="63" rx="18" fill="url(#blue)" stroke="#fff" stroke-opacity=".15"/>
+  <g stroke="#fff" stroke-width="3" stroke-linecap="round">
+    <path d="M15 21h34M15 32h34M15 43h34"/>
+    <circle cx="26" cy="21" r="4" fill="#fff" stroke="none"/>
+    <circle cx="40" cy="32" r="4" fill="#fff" stroke="none"/>
+    <circle cx="31" cy="43" r="4" fill="#fff" stroke="none"/>
+  </g>
+</svg>

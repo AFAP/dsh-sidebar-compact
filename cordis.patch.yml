@@ -1,0 +1,6 @@
+# dsh-sidebar-compact bundle patch: adds the sidebar grid plugin row to the
+# web profile composition. Applied as a bundle layer after dsh-base and
+# dsh-web-app, beside the other dsh.client rows.
+- insert:
+    - id: dsh-sidebar-compact
+      name: dsh-sidebar-compact

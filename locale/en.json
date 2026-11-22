@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Sidebar icon grid",
+    "description": "Turns the left sidebar's panel entries into a compact icon grid with hover labels; adjust columns and icon sizes, and pin or hide entries from the Sidebar grid panel."
+  }
+}
