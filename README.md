@@ -9,7 +9,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![GitHub release](https://img.shields.io/github/v/release/AFAP/dsh-sidebar-compact?display_name=tag)](https://github.com/AFAP/dsh-sidebar-compact/releases)
-[![DSH](https://img.shields.io/badge/DSH-%5E0.2.3--alpha.2-blue)](https://github.com/deepseek-ai/deepseek-harness)
+[![DSH](https://img.shields.io/badge/DSH-%5E0.3.0--alpha.1-blue)](https://github.com/deepseek-ai/deepseek-harness)
 
 ## 1. 它解决了什么问题
 
@@ -23,7 +23,7 @@ DSH 的左侧栏默认一行一个面板入口。插件一多，导航区就被�
 
 ## 2. 功能特性
 
-- ✅ **紧凑网格**：默认 4 列、44px 格子、20px 图标，9 个面板 + 「更多」约 140px。
+- ✅ **紧凑网格**：默认 4 列、44px 格子、20px 图标，十来个面板 + 「更多」约 140px（3 行）。
 - ✅ **悬停名称**：鼠标悬停或键盘聚焦时，在侧栏右侧浮出名称气泡。
 - ✅ **可视化设置**：点侧栏的「侧栏网格」滑杆图标，调整列数（2–6）、格子高度（36–56px）、图标大小（14–24px）。
 - ✅ **固定在侧栏**：设置页底部逐项开关入口；「插件」和本设置页始终显示，支持「全部显示」。
@@ -114,7 +114,7 @@ dsh-sidebar-compact/
 |---|---|
 | 侧栏出现两个「侧栏网格」 | 旧本地链接版还在：执行 `dsh plugin --profile web remove @local/sidebar-compact` |
 | 安装后界面没变 | 重启 `dsh web`；确认插件列表里 `dsh-sidebar-compact` 已启用 |
-| 提示 `incompatible-version` | 当前 DSH 低于 `0.2.3-alpha.2`；升级 DSH，或使用旧版本插件 |
+| 提示 `incompatible-version` | 当前 DSH 低于 `0.3.0-alpha.1`；升级 DSH，或使用旧版本插件 |
 | 行图标偏移/背景不居中 | 本插件已隐藏新版 `panelTrailing` 占位；确认安装的是本仓库版本，不是旧本地版 |
 | 点开设置页但没有「固定在侧栏」 | 浏览器缓存了旧客户端；刷新页面，或重启 `dsh web` |
 | 想恢复宿主图钉 | 关闭本插件；宿主图钉与默认布局立即恢复 |

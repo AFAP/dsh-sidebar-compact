@@ -1,6 +1,6 @@
 {
   "name": "dsh-sidebar-compact",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Compact icon grid for DeepSeek Harness left-sidebar panels, with hover labels, visual size settings, and per-entry pin toggles.",
   "type": "module",
   "main": "lib/index.js",
@@ -21,7 +21,7 @@
     }
   },
   "engines": {
-    "dsh": "^0.2.3-alpha.2"
+    "dsh": "^0.3.0-alpha.1"
   },
   "repository": {
     "type": "git",

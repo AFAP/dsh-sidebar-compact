@@ -9,7 +9,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![GitHub release](https://img.shields.io/github/v/release/AFAP/dsh-sidebar-compact?display_name=tag)](https://github.com/AFAP/dsh-sidebar-compact/releases)
-[![DSH](https://img.shields.io/badge/DSH-%5E0.2.3--alpha.2-blue)](https://github.com/deepseek-ai/deepseek-harness)
+[![DSH](https://img.shields.io/badge/DSH-%5E0.3.0--alpha.1-blue)](https://github.com/deepseek-ai/deepseek-harness)
 
 ## 1. What it solves
 
@@ -24,7 +24,7 @@ tall and pushes the workspace list down. This plugin changes browser-side layout
 
 ## 2. Features
 
-- ✅ **Compact grid**: defaults to 4 columns, 44px cells, 20px icons; nine panels plus **More** take about 140px.
+- ✅ **Compact grid**: defaults to 4 columns, 44px cells, 20px icons; about a dozen panels plus **More** take about 140px (three rows).
 - ✅ **Hover names**: a label floats at the right edge of the sidebar on hover or keyboard focus.
 - ✅ **Visual settings**: click the sliders **Sidebar grid** entry to set columns (2–6), cell height (36–56px), and icon size (14–24px).
 - ✅ **Pin to sidebar**: a per-entry switch list at the bottom of the settings page; **Plugins** and this settings panel always stay visible, with **Show all**.
@@ -116,7 +116,7 @@ dsh-sidebar-compact/
 |---|---|
 | Two **Sidebar grid** entries | The old local-link build is still installed: `dsh plugin --profile web remove @local/sidebar-compact` |
 | UI unchanged after install | Restart `dsh web`; confirm `dsh-sidebar-compact` is enabled in the plugin list |
-| `incompatible-version` | DSH is older than `0.2.3-alpha.2`; upgrade DSH or use an older plugin build |
+| `incompatible-version` | DSH is older than `0.3.0-alpha.1`; upgrade DSH or use an older plugin build |
 | Icon shifted / background not centered | This build hides the new `panelTrailing` placeholder; confirm you installed this repository's version, not the old local build |
 | Settings page has no **Pin to sidebar** | The browser cached an old client; refresh the page or restart `dsh web` |
 | Want the host pin button back | Disable this plugin; the host pin button and default layout return immediately |
