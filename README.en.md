@@ -9,7 +9,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![GitHub release](https://img.shields.io/github/v/release/AFAP/dsh-sidebar-compact?display_name=tag)](https://github.com/AFAP/dsh-sidebar-compact/releases)
-[![DSH](https://img.shields.io/badge/DSH-%5E0.3.0--alpha.1-blue)](https://github.com/deepseek-ai/deepseek-harness)
+[![DSH](https://img.shields.io/badge/DSH-%5E0.4.0--rc.2-blue)](https://github.com/deepseek-ai/deepseek-harness)
 
 ## 1. What it solves
 
@@ -116,7 +116,7 @@ dsh-sidebar-compact/
 |---|---|
 | Two **Sidebar grid** entries | The old local-link build is still installed: `dsh plugin --profile web remove @local/sidebar-compact` |
 | UI unchanged after install | Restart `dsh web`; confirm `dsh-sidebar-compact` is enabled in the plugin list |
-| `incompatible-version` | DSH is older than `0.3.0-alpha.1`; upgrade DSH or use an older plugin build |
+| `incompatible-version` | DSH is older than `0.4.0-rc.2`; upgrade DSH or use an older plugin build |
 | Icon shifted / background not centered | This build hides the new `panelTrailing` placeholder; confirm you installed this repository's version, not the old local build |
 | Settings page has no **Pin to sidebar** | The browser cached an old client; refresh the page or restart `dsh web` |
 | Want the host pin button back | Disable this plugin; the host pin button and default layout return immediately |

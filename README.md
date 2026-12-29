@@ -9,7 +9,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![GitHub release](https://img.shields.io/github/v/release/AFAP/dsh-sidebar-compact?display_name=tag)](https://github.com/AFAP/dsh-sidebar-compact/releases)
-[![DSH](https://img.shields.io/badge/DSH-%5E0.3.0--alpha.1-blue)](https://github.com/deepseek-ai/deepseek-harness)
+[![DSH](https://img.shields.io/badge/DSH-%5E0.4.0--rc.2-blue)](https://github.com/deepseek-ai/deepseek-harness)
 
 ## 1. 它解决了什么问题
 
@@ -114,7 +114,7 @@ dsh-sidebar-compact/
 |---|---|
 | 侧栏出现两个「侧栏网格」 | 旧本地链接版还在：执行 `dsh plugin --profile web remove @local/sidebar-compact` |
 | 安装后界面没变 | 重启 `dsh web`；确认插件列表里 `dsh-sidebar-compact` 已启用 |
-| 提示 `incompatible-version` | 当前 DSH 低于 `0.3.0-alpha.1`；升级 DSH，或使用旧版本插件 |
+| 提示 `incompatible-version` | 当前 DSH 低于 `0.4.0-rc.2`；升级 DSH，或使用旧版本插件 |
 | 行图标偏移/背景不居中 | 本插件已隐藏新版 `panelTrailing` 占位；确认安装的是本仓库版本，不是旧本地版 |
 | 点开设置页但没有「固定在侧栏」 | 浏览器缓存了旧客户端；刷新页面，或重启 `dsh web` |
 | 想恢复宿主图钉 | 关闭本插件；宿主图钉与默认布局立即恢复 |
