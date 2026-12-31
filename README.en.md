@@ -26,7 +26,7 @@ tall and pushes the workspace list down. This plugin changes browser-side layout
 
 - ✅ **Compact grid**: defaults to 4 columns, 44px cells, 20px icons; about a dozen panels plus **More** take about 140px (three rows).
 - ✅ **Hover names**: a label floats at the right edge of the sidebar on hover or keyboard focus.
-- ✅ **Visual settings**: click the sliders **Sidebar grid** entry to set columns (2–6), cell height (36–56px), and icon size (14–24px).
+- ✅ **Visual settings**: click the sliders **Sidebar grid** entry to set columns (2–8), cell height (36–56px), and icon size (14–24px).
 - ✅ **Pin to sidebar**: a per-entry switch list at the bottom of the settings page; **Plugins** and this settings panel always stay visible, with **Show all**.
 - ✅ **No click blockers**: hides the new DSH inline pin button and its row-trailing placeholder, keeping icons exactly centered.
 - ✅ **Local persistence**: layout and pin state live in `localStorage` and survive reload/restart.
